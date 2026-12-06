@@ -1,0 +1,239 @@
+2026-12-06 00:08:27 bundle trim: 8997 bundles known, 1449 are dependencies and stay open
+2026-12-06 00:08:27 bundle trim: closed 2 bundles, unity -0 MB in 0 ms | total 2 bundles, -0 MB | ws 1343 MB, private 1406 MB, unity 230/436 MB, mono 359/505 MB
+2026-12-06 00:08:50 bundle trim: closed 29 bundles, unity -3 MB in 27 ms | total 31 bundles, -3 MB | ws 3353 MB, private 3464 MB, unity 887/1146 MB, mono 1048/1751 MB
+2026-12-06 00:08:55 bundle trim: closed 2 bundles, unity -0 MB in 0 ms | total 33 bundles, -3 MB | ws 3391 MB, private 3517 MB, unity 948/1194 MB, mono 1054/1751 MB
+2026-12-06 00:08:58 bundle trim: closed 1 bundles, unity -0 MB in 0 ms | total 34 bundles, -3 MB | ws 3404 MB, private 3517 MB, unity 935/1194 MB, mono 1056/1751 MB
+2026-12-06 00:09:01 bundle trim: closed 1 bundles, unity -0 MB in 0 ms | total 35 bundles, -3 MB | ws 3405 MB, private 3519 MB, unity 936/1194 MB, mono 1056/1751 MB
+2026-12-06 00:10:40 bundle trim: closed 1 bundles, unity -0 MB in 0 ms | total 36 bundles, -3 MB | ws 3473 MB, private 3584 MB, unity 929/1230 MB, mono 1080/1751 MB
+2026-12-06 00:10:44 bundle trim: closed 11 bundles, unity -1 MB in 1 ms | total 47 bundles, -5 MB | ws 3666 MB, private 3790 MB, unity 1151/1422 MB, mono 1047/1751 MB
+2026-12-06 00:10:44 census raid start: ws 3666 MB, private 3790 MB, unity 1151/1422 MB, mono 1047/1751 MB | system used 3666 MB, total used 2199 MB, gc used 1047 MB, audio used 0 MB, video used 0 MB, profiler used 930 MB | Texture2D 3298 (207 MB) Cubemap 32 (0 MB) RenderTexture 10 (0 MB) Mesh 449 (12 MB) AudioClip 4387 (0 MB) TerrainData 0 (0 MB) AnimationClip 2223 (0 MB) | bundles 147
+2026-12-06 00:10:45   objects 817579: GameObject 195337, RectTransform 150920, CanvasRenderer 124685, Image 89612, Transform 44417, LayoutElement 27063, TextMeshProUGUI 16922, NonDrawingGraphic 10110, HoverTrigger 9816, CanvasGroup 9391, VerticalLayoutGroup 8673, TextAsset 8099, PixelPerfectSpriteScaler 7674, MeshFilter 6337, MeshRenderer 6325
+2026-12-06 00:10:47 in-raid gc: managed 1096 -> 1053 MB in 43 frame(s), 4666 ms, private 3919 MB
+2026-12-06 00:12:00 in-raid gc: managed 1585 -> 1449 MB in 258 frame(s), 12169 ms, private 6296 MB
+2026-12-06 00:13:01 in-raid gc: managed 1588 -> 1450 MB in 5 frame(s), 240 ms, private 6448 MB
+2026-12-06 00:14:03 in-raid gc: managed 1591 -> 1449 MB in 38 frame(s), 1403 ms, private 6448 MB
+2026-12-06 00:14:31 filter trim: destroyed 554423 dead filters, kept 62555, unity -42 MB in 1011 ms | before: ws 6118 MB, private 6450 MB, unity 3266/4061 MB, mono 1592/1751 MB
+2026-12-06 00:15:14 filter trim: 15 s later: ws 6113 MB, private 6592 MB, unity 3141/4213 MB, mono 1596/1751 MB, late scene loads 0
+2026-12-06 00:15:14 census in raid: ws 6113 MB, private 6592 MB, unity 3141/4213 MB, mono 1596/1751 MB | system used 6113 MB, total used 4738 MB, gc used 1596 MB, audio used 0 MB, video used 0 MB, profiler used 3280 MB | Texture2D 3330 (207 MB) Cubemap 42 (0 MB) RenderTexture 13 (0 MB) Mesh 25400 (377 MB) AudioClip 4745 (0 MB) TerrainData 0 (0 MB) AnimationClip 2214 (0 MB) | bundles 147
+2026-12-06 00:15:17   objects 4084626: GameObject 1355960 (+1160623), Transform 1204613 (+1160196), MeshCollider 238837 (+233807), BallisticCollider 157915 (+152900), LODGroup 137439 (+137237), MeshFilter 132390 (+126053), MeshRenderer 68786 (+62461), BoxCollider 41197 (+35660), Mesh 25400 (+24951), TreeWind 17772 (+17772), LimbIK 17180 (+17160), Light 11430 (+10971), CullingLightObject 10773 (+10765), PhysicMaterial 10700 (+10691), SphereCollider 8200 (+8171)
+2026-12-06 00:15:17 in-raid gc: managed 1734 -> 1558 MB in 10 frame(s), 642 ms, private 6655 MB
+2026-12-06 00:15:20 bundle trim: closed 1 bundles, unity -0 MB in 0 ms | total 48 bundles, -5 MB | ws 6176 MB, private 6655 MB, unity 3141/4213 MB, mono 1559/1813 MB
+2026-12-06 00:16:09 bundle trim: closed 258 bundles, unity -52 MB in 744 ms | total 306 bundles, -57 MB | ws 6535 MB, private 6886 MB, unity 3516/4442 MB, mono 1684/1813 MB
+2026-12-06 00:16:13 bundle trim: closed 262 bundles, unity -83 MB in 785 ms | total 568 bundles, -140 MB | ws 6927 MB, private 7285 MB, unity 3925/4840 MB, mono 1687/1813 MB
+2026-12-06 00:16:16 bundle trim: closed 159 bundles, unity -21 MB in 500 ms | total 727 bundles, -161 MB | ws 7296 MB, private 7654 MB, unity 4356/5208 MB, mono 1689/1813 MB
+2026-12-06 00:16:20 bundle trim: closed 123 bundles, unity -21 MB in 620 ms | total 850 bundles, -183 MB | ws 7301 MB, private 7654 MB, unity 4317/5208 MB, mono 1565/1813 MB
+2026-12-06 00:16:20 in-raid gc: managed 1690 -> 1565 MB in 40 frame(s), 2752 ms, private 7654 MB
+2026-12-06 00:16:23 bundle trim: closed 73 bundles, unity -37 MB in 185 ms | total 923 bundles, -220 MB | ws 7535 MB, private 7895 MB, unity 4553/5448 MB, mono 1566/1813 MB
+2026-12-06 00:16:27 bundle trim: closed 92 bundles, unity -21 MB in 257 ms | total 1015 bundles, -242 MB | ws 7567 MB, private 7927 MB, unity 4552/5480 MB, mono 1566/1813 MB
+2026-12-06 00:16:30 bundle trim: closed 95 bundles, unity -137 MB in 278 ms | total 1110 bundles, -379 MB | ws 7592 MB, private 7939 MB, unity 4452/5492 MB, mono 1566/1813 MB
+2026-12-06 00:16:33 bundle trim: closed 79 bundles, unity -3 MB in 240 ms | total 1189 bundles, -383 MB | ws 7659 MB, private 8009 MB, unity 4638/5562 MB, mono 1567/1813 MB
+2026-12-06 00:16:36 bundle trim: closed 43 bundles, unity -40 MB in 180 ms | total 1232 bundles, -424 MB | ws 7903 MB, private 8312 MB, unity 4817/5764 MB, mono 1634/1909 MB
+2026-12-06 00:16:39 bundle trim: closed 27 bundles, unity -42 MB in 36 ms | total 1259 bundles, -466 MB | ws 8049 MB, private 8459 MB, unity 4937/5902 MB, mono 1695/1909 MB
+2026-12-06 00:17:07 bundle trim: closed 51 bundles, unity -30 MB in 178 ms | total 1310 bundles, -497 MB | ws 1480 MB, private 8971 MB, unity 5062/6030 MB, mono 1934/2261 MB
+2026-12-06 00:17:12 bundle trim: closed 100 bundles, unity -172 MB in 339 ms | total 1410 bundles, -669 MB | ws 2628 MB, private 9479 MB, unity 5325/6530 MB, mono 1945/2261 MB
+2026-12-06 00:17:16 bundle trim: closed 111 bundles, unity -139 MB in 552 ms | total 1521 bundles, -809 MB | ws 3161 MB, private 9703 MB, unity 5570/6752 MB, mono 1961/2261 MB
+2026-12-06 00:17:19 bundle trim: closed 32 bundles, unity -28 MB in 36 ms | total 1553 bundles, -838 MB | ws 3311 MB, private 9778 MB, unity 5634/6827 MB, mono 1971/2261 MB
+2026-12-06 00:17:27 in-raid gc: managed 1973 -> 1954 MB in 108 frame(s), 6626 ms, private 9806 MB
+2026-12-06 00:17:28 bundle trim: closed 5 bundles, unity -3 MB in 1 ms | total 1558 bundles, -841 MB | ws 3737 MB, private 9806 MB, unity 5672/6835 MB, mono 1955/2261 MB
+2026-12-06 00:17:31 bundle trim: closed 3 bundles, unity -0 MB in 1 ms | total 1561 bundles, -842 MB | ws 3872 MB, private 9914 MB, unity 5824/6941 MB, mono 1956/2261 MB
+2026-12-06 00:17:37 bundle trim: closed 1 bundles, unity -0 MB in 1 ms | total 1562 bundles, -842 MB | ws 3928 MB, private 9914 MB, unity 5847/6941 MB, mono 1956/2261 MB
+2026-12-06 00:17:40 bundle trim: closed 1 bundles, unity -0 MB in 1 ms | total 1563 bundles, -842 MB | ws 3935 MB, private 9914 MB, unity 5854/6941 MB, mono 1957/2261 MB
+2026-12-06 00:17:48 meshes: collider 17792 (163 MB, 793 readable) | filter+renderer 11453 (446 MB, 1657 readable) | filter, no renderer 509 (0 MB, 0 readable) | skinned 358 (82 MB, 270 readable) | unreferenced 2545 (174 MB, 923 readable) | 
+2026-12-06 00:17:48   mesh BTR_82_interior_LOD0 3 MB, 84315 verts, readable False, filter+renderer
+2026-12-06 00:17:48   mesh RainFallDrops GetMesh 3 MB, 65532 verts, readable True, filter+renderer
+2026-12-06 00:17:48   mesh Malevicha_1_Outdoor_Walls_LOD0 2 MB, 53896 verts, readable False, filter+renderer
+2026-12-06 00:17:48   mesh Kamchatskaya_1_Outdoor_SHADOW_LODLAST 1 MB, 44414 verts, readable False, filter+renderer
+2026-12-06 00:17:48   mesh Terrakot_Outdoor_Part_4_LOD0 1 MB, 40992 verts, readable False, filter+renderer
+2026-12-06 00:17:48   mesh CR_Ana_Tactical_M2_LOD0 1 MB, 18079 verts, readable True, skinned
+2026-12-06 00:17:48   mesh Klimova2_Outdoor_Walls_LOD0 1 MB, 35691 verts, readable False, filter+renderer
+2026-12-06 00:17:48   mesh Klimova_10_Outdoor_LOD0 1 MB, 38464 verts, readable False, filter+renderer
+2026-12-06 00:17:48   mesh weapon_izhmash_ak100_body_foldable_stock_LOD0 1 MB, 27626 verts, readable True, filter+renderer
+2026-12-06 00:17:48   mesh CR_plate_carrier_stich_defence_mod2_lod0 1 MB, 13247 verts, readable True, skinned
+2026-12-06 00:17:48   mesh Primorskiy_52_Outdoor_LODLAST 1 MB, 34947 verts, readable False, filter+renderer
+2026-12-06 00:17:48   mesh Klimova_16a_Indoor_Floor03_LOD0 1 MB, 15371 verts, readable False, filter+renderer
+2026-12-06 00:18:29 in-raid gc: managed 1979 -> 1957 MB in 75 frame(s), 1590 ms, private 9921 MB
+2026-12-06 00:19:19 census in raid: ws 4383 MB, private 9921 MB, unity 5863/6941 MB, mono 1966/2261 MB | system used 4384 MB, total used 7829 MB, gc used 1966 MB, audio used 0 MB, video used 0 MB, profiler used 4282 MB | Texture2D 9136 (207 MB) Cubemap 70 (6 MB) RenderTexture 22 (0 MB) Mesh 32657 (866 MB) AudioClip 16306 (0 MB) TerrainData 0 (0 MB) AnimationClip 7195 (0 MB) | bundles 812
+2026-12-06 00:19:23   objects 4577126: Transform 1359863 (+155250), GameObject 1502778 (+146818), MeshFilter 165655 (+33265), MeshRenderer 101038 (+32252), BoxCollider 59604 (+18407), LActionState 14935 (+14594), AnimationEventsStateBehaviour 13730 (+13418), AudioClip 16306 (+11561), RectTransform 142915 (-8432), LODGroup 145854 (+8415), PreviewPivot 8209 (+8112), Mesh 32657 (+7257), CanvasRenderer 118249 (-6756), ObservedLootItem 6769 (+6687), Texture2D 9136 (+5806)
+2026-12-06 00:19:32 in-raid gc: managed 2218 -> 1994 MB in 125 frame(s), 2403 ms, private 10056 MB
+2026-12-06 00:20:26 bundle trim: closed 4 bundles, unity -5 MB in 1 ms | total 1567 bundles, -848 MB | ws 5223 MB, private 10229 MB, unity 6050/7113 MB, mono 2009/2395 MB
+2026-12-06 00:20:32 bundle trim: closed 4 bundles, unity -1 MB in 1 ms | total 1571 bundles, -850 MB | ws 5311 MB, private 10313 MB, unity 6139/7197 MB, mono 2010/2395 MB
+2026-12-06 00:20:34 in-raid gc: managed 2011 -> 1996 MB in 96 frame(s), 1844 ms, private 10313 MB
+2026-12-06 00:21:37 in-raid gc: managed 2012 -> 1998 MB in 93 frame(s), 1802 ms, private 10320 MB
+2026-12-06 00:22:39 in-raid gc: managed 2014 -> 1998 MB in 128 frame(s), 2479 ms, private 10329 MB
+2026-12-06 00:23:23 census in raid: ws 5432 MB, private 10347 MB, unity 6174/7221 MB, mono 2009/2395 MB | system used 5432 MB, total used 8184 MB, gc used 2009 MB, audio used 0 MB, video used 0 MB, profiler used 4428 MB | Texture2D 9201 (207 MB) Cubemap 70 (6 MB) RenderTexture 22 (0 MB) Mesh 32727 (868 MB) AudioClip 16400 (0 MB) TerrainData 0 (0 MB) AnimationClip 7298 (0 MB) | bundles 815
+2026-12-06 00:23:27   objects 4585732: Transform 1362454 (+2591), GameObject 1505369 (+2591), MeshFilter 166106 (+451), MeshRenderer 101484 (+446), AnimationEventsStateBehaviour 14085 (+355), LActionState 15221 (+286), BoxCollider 59851 (+247), RainCondensator 3293 (+148), AnimationClip 7298 (+103), AudioClip 16400 (+94), LODGroup 145944 (+90), PreviewPivot 8294 (+85), ObservedLootItem 6846 (+77), Mesh 32727 (+70), Texture2D 9201 (+65)
+2026-12-06 00:23:41 in-raid gc: managed 2266 -> 2038 MB in 80 frame(s), 1604 ms, private 10414 MB
+2026-12-06 00:24:44 in-raid gc: managed 2058 -> 2043 MB in 102 frame(s), 2109 ms, private 10414 MB
+2026-12-06 00:26:27 bundle trim: 8997 bundles known, 1449 are dependencies and stay open
+2026-12-06 00:26:27 bundle trim: closed 1 bundles, unity --8 MB in 25 ms | total 1 bundles, --8 MB | ws 1289 MB, private 1354 MB, unity 192/404 MB, mono 361/494 MB
+2026-12-06 00:26:30 bundle trim: closed 1 bundles, unity -0 MB in 0 ms | total 2 bundles, --8 MB | ws 1366 MB, private 1430 MB, unity 231/440 MB, mono 417/494 MB
+2026-12-06 00:26:50 bundle trim: closed 19 bundles, unity -0 MB in 1 ms | total 21 bundles, --8 MB | ws 3312 MB, private 3451 MB, unity 783/1059 MB, mono 1715/1819 MB
+2026-12-06 00:26:56 bundle trim: closed 1 bundles, unity -0 MB in 0 ms | total 22 bundles, --7 MB | ws 3519 MB, private 3658 MB, unity 948/1195 MB, mono 1348/1883 MB
+2026-12-06 00:26:59 bundle trim: closed 10 bundles, unity -2 MB in 1 ms | total 32 bundles, --5 MB | ws 3532 MB, private 3658 MB, unity 931/1195 MB, mono 1350/1883 MB
+2026-12-06 00:27:05 bundle trim: closed 3 bundles, unity -0 MB in 0 ms | total 35 bundles, --5 MB | ws 3535 MB, private 3661 MB, unity 938/1195 MB, mono 1362/1883 MB
+2026-12-06 00:40:32 bundle trim: 8997 bundles known, 1449 are dependencies
+2026-12-06 00:40:32 bundle trim: closed 2 + 1 shared, unity --5 MB in 92 ms | total 3, --5 MB, reopened 0 (+0 MB) | ws 1492 MB, private 1624 MB, unity 256/468 MB, mono 525/654 MB
+2026-12-06 00:40:54 bundle trim: closed 30 + 0 shared, unity -3 MB in 24 ms | total 33, --2 MB, reopened 1 (+0 MB) | ws 3376 MB, private 3499 MB, unity 885/1146 MB, mono 1098/1778 MB
+2026-12-06 00:41:00 bundle trim: closed 2 + 0 shared, unity -0 MB in 0 ms | total 35, --2 MB, reopened 1 (+0 MB) | ws 3415 MB, private 3552 MB, unity 946/1194 MB, mono 1082/1778 MB
+2026-12-06 00:41:10 bundle trim: closed 1 + 140 shared, unity -5 MB in 7016 ms | total 176, -3 MB, reopened 1 (+0 MB) | ws 3441 MB, private 3558 MB, unity 939/1194 MB, mono 1095/1778 MB
+2026-12-06 00:43:27 bundle trim: closed 12 + 2 shared, unity -1 MB in 1 ms | total 190, -5 MB, reopened 8 (+2 MB) | ws 3933 MB, private 4116 MB, unity 1463/1691 MB, mono 1118/1794 MB
+2026-12-06 00:43:31 census raid start: ws 3899 MB, private 4108 MB, unity 1324/1679 MB, mono 1060/1794 MB | system used 3901 MB, total used 2384 MB, gc used 1060 MB, audio used 0 MB, video used 0 MB, profiler used 967 MB | Texture2D 3538 (192 MB) Cubemap 46 (0 MB) RenderTexture 9 (0 MB) Mesh 1506 (55 MB) AudioClip 4378 (0 MB) TerrainData 0 (0 MB) AnimationClip 2912 (0 MB) | bundles 43
+2026-12-06 00:43:32   objects 817371: GameObject 194551, RectTransform 150919, CanvasRenderer 124687, Image 89612, Transform 43632, LayoutElement 27063, TextMeshProUGUI 16920, NonDrawingGraphic 10110, HoverTrigger 9816, CanvasGroup 9391, VerticalLayoutGroup 8672, TextAsset 8059, PixelPerfectSpriteScaler 7674, MeshFilter 6290, MeshRenderer 6279
+2026-12-06 00:43:32 in-raid gc: managed 1118 -> 1085 MB in 36 frame(s), 4824 ms, private 4149 MB
+2026-12-06 00:44:35 in-raid gc: managed 1530 -> 1459 MB in 12 frame(s), 2092 ms, private 6205 MB
+2026-12-06 00:45:36 in-raid gc: managed 1605 -> 1461 MB in 5 frame(s), 211 ms, private 6640 MB
+2026-12-06 00:46:37 in-raid gc: managed 1604 -> 1461 MB in 12 frame(s), 685 ms, private 6640 MB
+2026-12-06 00:46:55 filter trim: destroyed 554423 dead filters, kept 62555, unity -42 MB in 1058 ms | before: ws 6317 MB, private 6642 MB, unity 3370/4195 MB, mono 1601/1794 MB
+2026-12-06 00:47:39 filter trim: 15 s later: ws 6311 MB, private 6785 MB, unity 3245/4343 MB, mono 1604/1794 MB, late scene loads 0
+2026-12-06 00:47:40 census in raid: ws 6311 MB, private 6785 MB, unity 3245/4343 MB, mono 1604/1794 MB | system used 6311 MB, total used 4850 MB, gc used 1604 MB, audio used 0 MB, video used 0 MB, profiler used 3288 MB | Texture2D 3093 (192 MB) Cubemap 46 (0 MB) RenderTexture 13 (0 MB) Mesh 25404 (377 MB) AudioClip 4770 (0 MB) TerrainData 0 (0 MB) AnimationClip 2912 (0 MB) | bundles 43
+2026-12-06 00:47:43   objects 4084997: GameObject 1355968 (+1161417), Transform 1204613 (+1160981), MeshCollider 238837 (+233807), BallisticCollider 157915 (+152900), LODGroup 137439 (+137244), MeshFilter 132390 (+126100), MeshRenderer 68786 (+62507), BoxCollider 41197 (+35696), Mesh 25404 (+23898), TreeWind 17772 (+17772), LimbIK 17180 (+17160), Light 11430 (+10971), CullingLightObject 10773 (+10765), PhysicMaterial 10702 (+10691), SphereCollider 8200 (+8171)
+2026-12-06 00:47:44 in-raid gc: managed 1583 -> 1576 MB in 5 frame(s), 280 ms, private 6871 MB
+2026-12-06 00:47:47 bundle trim: closed 1 + 0 shared, unity -0 MB in 0 ms | total 191, -5 MB, reopened 8 (+2 MB) | ws 6384 MB, private 6871 MB, unity 3243/4343 MB, mono 1578/1879 MB
+2026-12-06 00:48:35 bundle trim: closed 46 + 0 shared, unity -12 MB in 145 ms | total 237, -18 MB, reopened 9 (+2 MB) | ws 6408 MB, private 6894 MB, unity 3295/4365 MB, mono 1700/1879 MB
+2026-12-06 00:48:39 bundle trim: closed 306 + 0 shared, unity -34 MB in 954 ms | total 543, -53 MB, reopened 10 (+2 MB) | ws 6819 MB, private 7211 MB, unity 3749/4681 MB, mono 1703/1879 MB
+2026-12-06 00:48:43 bundle trim: closed 215 + 0 shared, unity -87 MB in 681 ms | total 758, -140 MB, reopened 10 (+2 MB) | ws 7217 MB, private 7610 MB, unity 4141/5079 MB, mono 1707/1879 MB
+2026-12-06 00:48:46 in-raid gc: managed 1708 -> 1584 MB in 38 frame(s), 2564 ms, private 7768 MB
+2026-12-06 00:48:47 bundle trim: closed 136 + 0 shared, unity --19 MB in 648 ms | total 894, -122 MB, reopened 12 (+2 MB) | ws 7392 MB, private 7768 MB, unity 4389/5237 MB, mono 1584/1879 MB
+2026-12-06 00:48:50 bundle trim: closed 120 + 0 shared, unity -45 MB in 364 ms | total 1014, -168 MB, reopened 13 (+46 MB) | ws 7573 MB, private 7945 MB, unity 4534/5413 MB, mono 1584/1879 MB
+2026-12-06 00:48:53 bundle trim: closed 135 + 0 shared, unity -79 MB in 368 ms | total 1149, -247 MB, reopened 13 (+46 MB) | ws 7573 MB, private 7945 MB, unity 4441/5413 MB, mono 1585/1879 MB
+2026-12-06 00:48:57 bundle trim: closed 104 + 0 shared, unity -66 MB in 305 ms | total 1253, -313 MB, reopened 13 (+46 MB) | ws 7589 MB, private 7961 MB, unity 4374/5429 MB, mono 1586/1879 MB
+2026-12-06 00:49:00 bundle trim: closed 88 + 0 shared, unity -57 MB in 248 ms | total 1341, -371 MB, reopened 13 (+46 MB) | ws 7638 MB, private 8015 MB, unity 4570/5484 MB, mono 1587/1879 MB
+2026-12-06 00:49:05 bundle trim: closed 45 + 20 shared, unity -38 MB in 398 ms | total 1406, -410 MB, reopened 13 (+46 MB) | ws 8006 MB, private 8434 MB, unity 4909/5812 MB, mono 1662/1966 MB
+2026-12-06 00:49:12 bundle trim: closed 31 + 463 shared, unity -147 MB in 3444 ms | total 1900, -558 MB, reopened 13 (+46 MB) | ws 8406 MB, private 8803 MB, unity 4975/5988 MB, mono 1895/2142 MB
+2026-12-06 00:49:39 bundle trim: closed 44 + 5 shared, unity -116 MB in 259 ms | total 1949, -674 MB, reopened 29 (+50 MB) | ws 1554 MB, private 9090 MB, unity 5147/6172 MB, mono 1921/2222 MB
+2026-12-06 00:49:44 bundle trim: closed 71 + 0 shared, unity -48 MB in 434 ms | total 2020, -723 MB, reopened 42 (+122 MB) | ws 2626 MB, private 9588 MB, unity 5373/6660 MB, mono 1940/2222 MB
+2026-12-06 00:49:48 bundle trim: closed 92 + 0 shared, unity -367 MB in 289 ms | total 2112, -1090 MB, reopened 59 (+130 MB) | ws 3282 MB, private 10010 MB, unity 5538/7070 MB, mono 1944/2222 MB
+2026-12-06 00:49:51 bundle trim: closed 21 + 0 shared, unity -68 MB in 87 ms | total 2133, -1158 MB, reopened 59 (+130 MB) | ws 3550 MB, private 10095 MB, unity 5712/7154 MB, mono 1959/2222 MB
+2026-12-06 00:49:53 in-raid gc: managed 1943 -> 1934 MB in 90 frame(s), 6538 ms, private 10111 MB
+2026-12-06 00:49:54 bundle trim: closed 1 + 78 shared, unity -51 MB in 103 ms | total 2212, -1210 MB, reopened 59 (+130 MB) | ws 3699 MB, private 10112 MB, unity 5669/7170 MB, mono 1934/2222 MB
+2026-12-06 00:50:01 bundle trim: closed 6 + 0 shared, unity -3 MB in 1 ms | total 2218, -1214 MB, reopened 59 (+130 MB) | ws 4011 MB, private 10230 MB, unity 5863/7268 MB, mono 1968/2222 MB
+2026-12-06 00:50:04 bundle trim: closed 0 + 5 shared, unity -138 MB in 4 ms | total 2223, -1352 MB, reopened 59 (+130 MB) | ws 4122 MB, private 10331 MB, unity 5914/7367 MB, mono 1968/2222 MB
+2026-12-06 00:50:07 bundle trim: closed 1 + 0 shared, unity -0 MB in 0 ms | total 2224, -1353 MB, reopened 60 (+130 MB) | ws 4184 MB, private 10338 MB, unity 5942/7367 MB, mono 1974/2222 MB
+2026-12-06 00:50:37 bundle trim: closed 1 + 0 shared, unity -0 MB in 0 ms | total 2225, -1353 MB, reopened 60 (+130 MB) | ws 4261 MB, private 10339 MB, unity 5945/7367 MB, mono 1988/2222 MB
+2026-12-06 00:50:56 in-raid gc: managed 1993 -> 1942 MB in 83 frame(s), 1770 ms, private 10339 MB
+2026-12-06 00:51:40 census in raid: ws 4328 MB, private 10339 MB, unity 5956/7367 MB, mono 1951/2222 MB | system used 4329 MB, total used 7908 MB, gc used 1951 MB, audio used 0 MB, video used 0 MB, profiler used 4732 MB | Texture2D 8693 (192 MB) Cubemap 72 (6 MB) RenderTexture 22 (0 MB) Mesh 31901 (841 MB) AudioClip 15845 (0 MB) TerrainData 0 (0 MB) AnimationClip 8392 (0 MB) | bundles 98
+2026-12-06 00:51:44   objects 4586300: Transform 1362067 (+157454), GameObject 1504982 (+149014), MeshFilter 166410 (+34020), MeshRenderer 101126 (+32340), BoxCollider 61016 (+19819), LActionState 15095 (+14754), AnimationEventsStateBehaviour 14470 (+14148), AudioClip 15845 (+11075), LODGroup 146803 (+9364), PreviewPivot 9281 (+9184), RectTransform 142915 (-8440), ObservedLootItem 7885 (+7803), CanvasRenderer 118249 (-6764), Mesh 31901 (+6497), Texture2D 8693 (+5600)
+2026-12-06 00:51:56 bundle trim: closed 6 + 0 shared, unity -0 MB in 0 ms | total 2231, -1353 MB, reopened 64 (+130 MB) | ws 5249 MB, private 10490 MB, unity 5969/7383 MB, mono 2207/2356 MB
+2026-12-06 00:51:59 in-raid gc: managed 2207 -> 1980 MB in 125 frame(s), 2594 ms, private 10490 MB
+2026-12-06 00:51:59 bundle trim: closed 8 + 2 shared, unity -0 MB in 1 ms | total 2241, -1354 MB, reopened 64 (+130 MB) | ws 5295 MB, private 10501 MB, unity 5973/7394 MB, mono 1980/2356 MB
+2026-12-06 00:52:08 bundle trim: closed 8 + 0 shared, unity --3 MB in 4 ms | total 2249, -1352 MB, reopened 72 (+131 MB) | ws 5311 MB, private 10505 MB, unity 6091/7398 MB, mono 1984/2356 MB
+2026-12-06 00:52:11 bundle trim: closed 1 + 1 shared, unity -59 MB in 1 ms | total 2251, -1411 MB, reopened 72 (+131 MB) | ws 5317 MB, private 10505 MB, unity 6025/7398 MB, mono 1985/2356 MB
+2026-12-06 00:52:17 bundle trim: closed 7 + 1 shared, unity -13 MB in 1 ms | total 2259, -1425 MB, reopened 74 (+131 MB) | ws 5342 MB, private 10514 MB, unity 6040/7406 MB, mono 1989/2356 MB
+2026-12-06 00:52:26 bundle trim: closed 7 + 0 shared, unity -0 MB in 0 ms | total 2266, -1425 MB, reopened 75 (+131 MB) | ws 5357 MB, private 10530 MB, unity 6052/7422 MB, mono 1994/2356 MB
+2026-12-06 00:56:06 bundle trim: 8997 bundles known, 1449 are dependencies
+2026-12-06 00:56:06 bundle trim: closed 2 + 1 shared, unity -0 MB in 1 ms | total 3, -0 MB, reopened 0 (+0 MB) | ws 1324 MB, private 1416 MB, unity 219/440 MB, mono 394/505 MB
+2026-12-06 00:56:24 bundle trim: closed 8 + 0 shared, unity -0 MB in 0 ms | total 11, -0 MB, reopened 1 (+0 MB) | ws 3167 MB, private 3305 MB, unity 729/1005 MB, mono 1628/1740 MB
+2026-12-06 00:56:29 bundle trim: closed 13 + 0 shared, unity -0 MB in 1 ms | total 24, -1 MB, reopened 1 (+0 MB) | ws 3490 MB, private 3622 MB, unity 880/1151 MB, mono 1898/1900 MB
+2026-12-06 00:56:35 bundle trim: closed 9 + 0 shared, unity -2 MB in 0 ms | total 33, -3 MB, reopened 1 (+0 MB) | ws 3539 MB, private 3675 MB, unity 941/1199 MB, mono 1379/1900 MB
+2026-12-06 00:56:38 bundle trim: closed 2 + 0 shared, unity -0 MB in 0 ms | total 35, -3 MB, reopened 1 (+0 MB) | ws 3553 MB, private 3678 MB, unity 929/1199 MB, mono 1381/1900 MB
+2026-12-06 00:56:48 bundle trim: closed 1 + 140 shared, unity -5 MB in 6970 ms | total 176, -9 MB, reopened 1 (+0 MB) | ws 3563 MB, private 3698 MB, unity 937/1215 MB, mono 1393/1900 MB
+2026-12-06 00:59:29 bundle trim: closed 1 + 0 shared, unity -0 MB in 0 ms | total 177, -9 MB, reopened 3 (+2 MB) | ws 3739 MB, private 3846 MB, unity 1100/1343 MB, mono 1465/1900 MB
+2026-12-06 00:59:32 census raid start: ws 4055 MB, private 4240 MB, unity 1462/1711 MB, mono 1396/1908 MB | system used 4055 MB, total used 2859 MB, gc used 1396 MB, audio used 0 MB, video used 0 MB, profiler used 903 MB | Texture2D 2829 (188 MB) Cubemap 36 (0 MB) RenderTexture 10 (0 MB) Mesh 546 (11 MB) AudioClip 4613 (0 MB) TerrainData 0 (0 MB) AnimationClip 3258 (0 MB) | bundles 56
+2026-12-06 00:59:32   objects 780359: GameObject 195038, RectTransform 150944, CanvasRenderer 124709, Image 89624, Transform 44094, LayoutElement 27063, TextMeshProUGUI 16922, NonDrawingGraphic 10110, HoverTrigger 9816, CanvasGroup 9391, VerticalLayoutGroup 8673, TextAsset 8126, PixelPerfectSpriteScaler 7674, CustomTextMeshProUGUI 5842, Animation 5695
+2026-12-06 00:59:32 bundle trim: closed 11 + 2 shared, unity -1 MB in 6 ms | total 190, -11 MB, reopened 8 (+2 MB) | ws 4055 MB, private 4240 MB, unity 1461/1711 MB, mono 1413/1908 MB
+2026-12-06 00:59:33 in-raid gc: managed 1396 -> 1406 MB in 14 frame(s), 1337 ms, private 4240 MB
+2026-12-06 01:00:39 in-raid gc: managed 1995 -> 1764 MB in 107 frame(s), 6603 ms, private 6447 MB
+2026-12-06 01:01:40 in-raid gc: managed 1911 -> 1765 MB in 3 frame(s), 130 ms, private 6979 MB
+2026-12-06 01:04:14 bundle trim: 8997 bundles known, 1449 are dependencies
+2026-12-06 01:04:14 bundle trim: closed 2 + 1 shared, unity -0 MB in 1 ms | total 3, -0 MB, reopened 0 (+0 MB) | ws 1366 MB, private 1444 MB, unity 255/470 MB, mono 393/500 MB
+2026-12-06 01:04:38 bundle trim: closed 28 + 0 shared, unity -3 MB in 18 ms | total 31, -3 MB, reopened 1 (+0 MB) | ws 3300 MB, private 3443 MB, unity 876/1123 MB, mono 1018/1748 MB
+2026-12-06 01:04:47 bundle trim: closed 3 + 0 shared, unity -0 MB in 0 ms | total 34, -3 MB, reopened 1 (+0 MB) | ws 3375 MB, private 3496 MB, unity 926/1163 MB, mono 1038/1748 MB
+2026-12-06 01:04:57 bundle trim: closed 2 + 140 shared, unity -5 MB in 6957 ms | total 176, -9 MB, reopened 1 (+0 MB) | ws 3381 MB, private 3513 MB, unity 934/1179 MB, mono 1051/1748 MB
+2026-12-06 01:07:13 bundle trim: closed 3 + 0 shared, unity -1 MB in 0 ms | total 179, -11 MB, reopened 13 (+0 MB) | ws 3454 MB, private 3565 MB, unity 969/1239 MB, mono 1047/1748 MB
+2026-12-06 01:07:16 bundle trim: closed 6 + 0 shared, unity -8 MB in 0 ms | total 185, -19 MB, reopened 19 (+1 MB) | ws 3589 MB, private 3690 MB, unity 1066/1363 MB, mono 1050/1748 MB
+2026-12-06 01:07:19 bundle trim: closed 18 + 0 shared, unity -34 MB in 1 ms | total 203, -53 MB, reopened 23 (+3 MB) | ws 3796 MB, private 3900 MB, unity 1183/1551 MB, mono 1059/1748 MB
+2026-12-06 01:07:22 bundle trim: closed 11 + 2 shared, unity --21 MB in 102 ms | total 216, -32 MB, reopened 24 (+3 MB) | ws 4024 MB, private 4165 MB, unity 1453/1808 MB, mono 1050/1748 MB
+2026-12-06 01:07:25 census raid start: ws 3957 MB, private 4163 MB, unity 1286/1801 MB, mono 1013/1748 MB | system used 3963 MB, total used 2302 MB, gc used 1013 MB, audio used 0 MB, video used 0 MB, profiler used 962 MB | Texture2D 3607 (187 MB) Cubemap 47 (0 MB) RenderTexture 9 (0 MB) Mesh 2460 (81 MB) AudioClip 4378 (0 MB) TerrainData 0 (0 MB) AnimationClip 2912 (0 MB) | bundles 44
+2026-12-06 01:07:26   objects 818286: GameObject 194555, RectTransform 150919, CanvasRenderer 124687, Image 89612, Transform 43636, LayoutElement 27063, TextMeshProUGUI 16920, NonDrawingGraphic 10110, HoverTrigger 9816, CanvasGroup 9391, VerticalLayoutGroup 8672, TextAsset 8058, PixelPerfectSpriteScaler 7674, MeshFilter 6290, MeshRenderer 6279
+2026-12-06 01:07:29 in-raid gc: managed 1074 -> 1022 MB in 85 frame(s), 7706 ms, private 4171 MB
+2026-12-06 01:08:21 filter trim: destroyed 554423 dead filters, kept 62555, unity -42 MB in 939 ms | before: ws 5865 MB, private 6188 MB, unity 3032/3811 MB, mono 1570/1748 MB
+2026-12-06 01:09:43 bundle trim: 8997 bundles known, 1449 are dependencies
+2026-12-06 01:09:43 bundle trim: closed 2 + 1 shared, unity -0 MB in 1 ms | total 3, -0 MB, reopened 0 (+0 MB) | ws 1331 MB, private 1416 MB, unity 224/439 MB, mono 367/504 MB
+2026-12-06 01:10:07 bundle trim: closed 30 + 0 shared, unity -3 MB in 27 ms | total 33, -3 MB, reopened 1 (+0 MB) | ws 3376 MB, private 3510 MB, unity 882/1143 MB, mono 1685/1796 MB
+2026-12-06 01:10:14 bundle trim: closed 2 + 0 shared, unity -0 MB in 0 ms | total 35, -3 MB, reopened 1 (+0 MB) | ws 3482 MB, private 3628 MB, unity 943/1191 MB, mono 1115/1860 MB
+2026-12-06 01:10:24 bundle trim: closed 1 + 140 shared, unity -5 MB in 7018 ms | total 176, -9 MB, reopened 1 (+0 MB) | ws 3505 MB, private 3650 MB, unity 936/1207 MB, mono 1128/1860 MB
+2026-12-06 01:11:49 bundle trim: closed 1 + 0 shared, unity -2 MB in 0 ms | total 177, -12 MB, reopened 5 (+0 MB) | ws 3566 MB, private 3683 MB, unity 983/1239 MB, mono 1124/1860 MB
+2026-12-06 01:11:53 bundle trim: closed 19 + 0 shared, unity -28 MB in 1 ms | total 196, -40 MB, reopened 21 (+34 MB) | ws 3938 MB, private 4047 MB, unity 1246/1577 MB, mono 1129/1860 MB
+2026-12-06 01:11:56 bundle trim: closed 10 + 0 shared, unity -1 MB in 1 ms | total 206, -41 MB, reopened 21 (+34 MB) | ws 4060 MB, private 4171 MB, unity 1209/1695 MB, mono 1146/1860 MB
+2026-12-06 01:11:59 bundle trim: closed 2 + 2 shared, unity -0 MB in 0 ms | total 210, -42 MB, reopened 21 (+34 MB) | ws 4142 MB, private 4289 MB, unity 1322/1807 MB, mono 1098/1860 MB
+2026-12-06 01:12:00 census raid start: ws 4191 MB, private 4379 MB, unity 1331/1896 MB, mono 1102/1860 MB | system used 4191 MB, total used 2435 MB, gc used 1102 MB, audio used 0 MB, video used 0 MB, profiler used 982 MB | Texture2D 3899 (191 MB) Cubemap 47 (0 MB) RenderTexture 9 (0 MB) Mesh 3237 (103 MB) AudioClip 4378 (0 MB) TerrainData 0 (0 MB) AnimationClip 2912 (0 MB) | bundles 45
+2026-12-06 01:12:01   objects 819417: GameObject 194547, RectTransform 150911, CanvasRenderer 124679, Image 89608, Transform 43636, LayoutElement 27063, TextMeshProUGUI 16920, NonDrawingGraphic 10110, HoverTrigger 9816, CanvasGroup 9391, VerticalLayoutGroup 8672, TextAsset 8058, PixelPerfectSpriteScaler 7674, MeshFilter 6290, MeshRenderer 6279
+2026-12-06 01:12:01 in-raid gc: managed 1147 -> 1118 MB in 48 frame(s), 4914 ms, private 4380 MB
+2026-12-06 01:12:53 filter trim: destroyed 554423 dead filters, kept 62555, unity -42 MB in 914 ms | before: ws 5995 MB, private 6308 MB, unity 3032/3807 MB, mono 1597/1860 MB
+2026-12-06 01:13:34 filter trim: 15 s later: ws 5990 MB, private 6456 MB, unity 2908/3963 MB, mono 1599/1860 MB, late scene loads 0
+2026-12-06 01:13:38 bundle trim: closed 1 + 0 shared, unity -0 MB in 0 ms | total 211, -42 MB, reopened 21 (+34 MB) | ws 6022 MB, private 6472 MB, unity 2937/3979 MB, mono 1519/1860 MB
+2026-12-06 01:13:39 in-raid gc: managed 1599 -> 1519 MB in 100 frame(s), 4814 ms, private 6488 MB
+2026-12-06 01:14:40 in-raid gc: managed 1525 -> 1519 MB in 4 frame(s), 193 ms, private 6832 MB
+2026-12-06 01:15:36 bundle trim: closed 198 + 0 shared, unity --48 MB in 589 ms | total 409, --6 MB, reopened 22 (+34 MB) | ws 6667 MB, private 7026 MB, unity 3619/4531 MB, mono 1652/1860 MB
+2026-12-06 01:15:40 bundle trim: closed 292 + 0 shared, unity --16 MB in 1029 ms | total 701, --22 MB, reopened 22 (+34 MB) | ws 7244 MB, private 7595 MB, unity 4177/5099 MB, mono 1655/1860 MB
+2026-12-06 01:15:44 bundle trim: closed 163 + 0 shared, unity -22 MB in 687 ms | total 864, -0 MB, reopened 22 (+34 MB) | ws 7512 MB, private 7861 MB, unity 4500/5365 MB, mono 1526/1860 MB
+2026-12-06 01:15:44 in-raid gc: managed 1655 -> 1526 MB in 46 frame(s), 3346 ms, private 7932 MB
+2026-12-06 01:15:47 bundle trim: closed 162 + 0 shared, unity -58 MB in 489 ms | total 1026, -59 MB, reopened 23 (+34 MB) | ws 7634 MB, private 7978 MB, unity 4579/5481 MB, mono 1527/1860 MB
+2026-12-06 01:15:51 bundle trim: closed 128 + 0 shared, unity -11 MB in 468 ms | total 1154, -71 MB, reopened 23 (+34 MB) | ws 7841 MB, private 8182 MB, unity 4781/5685 MB, mono 1530/1860 MB
+2026-12-06 01:15:54 bundle trim: closed 149 + 0 shared, unity -85 MB in 434 ms | total 1303, -156 MB, reopened 23 (+34 MB) | ws 7905 MB, private 8242 MB, unity 4779/5745 MB, mono 1532/1860 MB
+2026-12-06 01:15:58 bundle trim: closed 89 + 0 shared, unity -76 MB in 247 ms | total 1392, -233 MB, reopened 23 (+34 MB) | ws 8000 MB, private 8346 MB, unity 4896/5849 MB, mono 1534/1860 MB
+2026-12-06 01:16:04 bundle trim: closed 61 + 386 shared, unity -144 MB in 2827 ms | total 1839, -377 MB, reopened 24 (+34 MB) | ws 8231 MB, private 8597 MB, unity 5054/6097 MB, mono 1624/1860 MB
+2026-12-06 01:16:05 census in raid: ws 8356 MB, private 8714 MB, unity 5258/6213 MB, mono 1627/1860 MB | system used 8356 MB, total used 6885 MB, gc used 1627 MB, audio used 0 MB, video used 0 MB, profiler used 4145 MB | Texture2D 7841 (191 MB) Cubemap 70 (2 MB) RenderTexture 13 (0 MB) Mesh 30761 (653 MB) AudioClip 9358 (0 MB) TerrainData 0 (0 MB) AnimationClip 7564 (0 MB) | bundles 197
+2026-12-06 01:16:09   objects 4476560: GameObject 1472067 (+1277520), Transform 1320720 (+1277084), MeshCollider 242057 (+237027), BallisticCollider 158022 (+153007), MeshFilter 158686 (+152396), LODGroup 144645 (+144450), MeshRenderer 93955 (+87676), BoxCollider 55395 (+49894), Mesh 30761 (+27524), TreeWind 17772 (+17772), LimbIK 17210 (+17190), Light 11536 (+11074), CullingLightObject 10812 (+10804), PhysicMaterial 10712 (+10701), LActionState 9682 (+9341)
+2026-12-06 01:16:09 bundle trim: closed 25 + 0 shared, unity -35 MB in 108 ms | total 1864, -413 MB, reopened 27 (+95 MB) | ws 8486 MB, private 8878 MB, unity 5226/6213 MB, mono 1944/2006 MB
+2026-12-06 01:16:13 bundle trim: closed 2 + 121 shared, unity -46 MB in 182 ms | total 1987, -459 MB, reopened 27 (+95 MB) | ws 8562 MB, private 8944 MB, unity 5178/6219 MB, mono 1897/2054 MB
+2026-12-06 01:16:40 bundle trim: closed 54 + 0 shared, unity -181 MB in 628 ms | total 2041, -641 MB, reopened 39 (+142 MB) | ws 1712 MB, private 9401 MB, unity 5406/6482 MB, mono 1947/2214 MB
+2026-12-06 01:16:44 bundle trim: closed 108 + 0 shared, unity -100 MB in 978 ms | total 2149, -741 MB, reopened 58 (+236 MB) | ws 3049 MB, private 10207 MB, unity 5955/7285 MB, mono 1962/2214 MB
+2026-12-06 01:16:48 bundle trim: closed 118 + 52 shared, unity -305 MB in 416 ms | total 2319, -1047 MB, reopened 84 (+278 MB) | ws 3524 MB, private 10361 MB, unity 6028/7438 MB, mono 1970/2214 MB
+2026-12-06 01:16:50 in-raid gc: managed 1964 -> 1956 MB in 87 frame(s), 5061 ms, private 10442 MB
+2026-12-06 01:16:51 bundle trim: closed 1 + 117 shared, unity -3 MB in 161 ms | total 2437, -1050 MB, reopened 84 (+278 MB) | ws 3776 MB, private 10458 MB, unity 6086/7534 MB, mono 1957/2214 MB
+2026-12-06 01:16:57 bundle trim: closed 1 + 0 shared, unity -3 MB in 0 ms | total 2438, -1054 MB, reopened 88 (+278 MB) | ws 4057 MB, private 10482 MB, unity 6103/7542 MB, mono 1995/2214 MB
+2026-12-06 01:17:00 bundle trim: closed 4 + 0 shared, unity -0 MB in 0 ms | total 2442, -1054 MB, reopened 88 (+278 MB) | ws 4077 MB, private 10485 MB, unity 6157/7542 MB, mono 1995/2214 MB
+2026-12-06 01:17:03 bundle trim: closed 4 + 1 shared, unity -138 MB in 4 ms | total 2447, -1192 MB, reopened 88 (+278 MB) | ws 4177 MB, private 10565 MB, unity 6175/7622 MB, mono 1996/2214 MB
+2026-12-06 01:17:09 bundle trim: closed 1 + 0 shared, unity -0 MB in 0 ms | total 2448, -1193 MB, reopened 88 (+278 MB) | ws 4211 MB, private 10565 MB, unity 6159/7622 MB, mono 1998/2214 MB
+2026-12-06 01:17:52 in-raid gc: managed 2009 -> 1965 MB in 79 frame(s), 1647 ms, private 10574 MB
+2026-12-06 01:18:54 in-raid gc: managed 1979 -> 1967 MB in 71 frame(s), 1384 ms, private 10577 MB
+2026-12-06 01:18:54 bundle trim: closed 1 + 0 shared, unity -0 MB in 0 ms | total 2449, -1193 MB, reopened 89 (+278 MB) | ws 4410 MB, private 10577 MB, unity 6192/7622 MB, mono 1967/2214 MB
+2026-12-06 01:18:57 bundle trim: closed 3 + 0 shared, unity -0 MB in 0 ms | total 2452, -1193 MB, reopened 89 (+278 MB) | ws 4415 MB, private 10577 MB, unity 6207/7622 MB, mono 1970/2214 MB
+2026-12-06 01:19:56 in-raid gc: managed 1990 -> 1973 MB in 88 frame(s), 1749 ms, private 10596 MB
+2026-12-06 01:20:06 census in raid: ws 4481 MB, private 10596 MB, unity 6201/7638 MB, mono 1975/2214 MB | system used 4481 MB, total used 8176 MB, gc used 1975 MB, audio used 0 MB, video used 0 MB, profiler used 4323 MB | Texture2D 9239 (191 MB) Cubemap 73 (2 MB) RenderTexture 22 (0 MB) Mesh 33193 (871 MB) AudioClip 16966 (0 MB) TerrainData 0 (0 MB) AnimationClip 8875 (0 MB) | bundles 116
+2026-12-06 01:20:11   objects 4613689: Transform 1370054 (+49334), GameObject 1512969 (+40902), MeshFilter 168674 (+9988), MeshRenderer 103767 (+9812), RectTransform 142915 (-8432), AudioClip 16966 (+7608), CanvasRenderer 118249 (-6756), BoxCollider 61425 (+6030), AnimationEventsStateBehaviour 14762 (+5953), LActionState 15398 (+5716), Image 85198 (-4592), Mesh 33193 (+2432), LayoutElement 25085 (-2112), PreviewPivot 9201 (+2087), LODGroup 146647 (+2002)
+2026-12-06 01:20:58 in-raid gc: managed 2231 -> 1977 MB in 88 frame(s), 1698 ms, private 10712 MB
+2026-12-06 01:22:00 in-raid gc: managed 2006 -> 1989 MB in 82 frame(s), 1805 ms, private 10713 MB
+2026-12-06 01:23:02 in-raid gc: managed 2039 -> 2008 MB in 85 frame(s), 1657 ms, private 10734 MB
+2026-12-06 01:24:04 in-raid gc: managed 2021 -> 2010 MB in 80 frame(s), 1541 ms, private 10735 MB
+2026-12-06 01:24:06 census in raid: ws 5524 MB, private 10735 MB, unity 6270/7658 MB, mono 2011/2327 MB | system used 5524 MB, total used 8281 MB, gc used 2011 MB, audio used 0 MB, video used 0 MB, profiler used 4459 MB | Texture2D 9239 (191 MB) Cubemap 73 (2 MB) RenderTexture 22 (0 MB) Mesh 33391 (871 MB) AudioClip 16966 (0 MB) TerrainData 0 (0 MB) AnimationClip 8875 (0 MB) | bundles 116
+2026-12-06 01:24:10   objects 4616865: Transform 1370824 (+770), GameObject 1513739 (+770), MeshRenderer 103984 (+217), MeshFilter 168891 (+217), Mesh 33391 (+198), BoxCollider 61520 (+95), MetaSpatialAudioSource 537 (+92), MetaXRAudioSourceExperimentalFeatures 537 (+92), MetaXRAudioSource 537 (+92), AudioSource 661 (+92), Rigidbody 3862 (-84), CharacterJoint 227 (-77), RainCondensator 3056 (+69), AnimationEventsStateBehaviour 14819 (+57), LActionState 15449 (+51)
+2026-12-06 01:25:06 in-raid gc: managed 2262 -> 2013 MB in 72 frame(s), 1379 ms, private 10735 MB
+2026-12-06 01:26:07 in-raid gc: managed 2018 -> 2013 MB in 55 frame(s), 1098 ms, private 10735 MB
+2026-12-06 01:26:13 bundle trim: closed 5 + 0 shared, unity -14 MB in 1 ms | total 2457, -1207 MB, reopened 89 (+278 MB) | ws 5577 MB, private 10737 MB, unity 6293/7660 MB, mono 2013/2327 MB
+2026-12-06 01:26:16 bundle trim: closed 1 + 0 shared, unity -41 MB in 1 ms | total 2458, -1248 MB, reopened 89 (+278 MB) | ws 5588 MB, private 10739 MB, unity 6306/7662 MB, mono 2014/2327 MB
+2026-12-06 01:26:43 bundle trim: closed 9 + 0 shared, unity -27 MB in 2 ms | total 2467, -1276 MB, reopened 89 (+278 MB) | ws 5593 MB, private 10741 MB, unity 6315/7664 MB, mono 2018/2327 MB
+2026-12-06 01:26:46 bundle trim: closed 2 + 0 shared, unity -48 MB in 1 ms | total 2469, -1325 MB, reopened 89 (+278 MB) | ws 5611 MB, private 10755 MB, unity 6347/7678 MB, mono 2018/2327 MB
+2026-12-06 01:27:09 in-raid gc: managed 2022 -> 2014 MB in 73 frame(s), 1421 ms, private 10755 MB
+2026-12-06 01:27:13 bundle trim: closed 10 + 2 shared, unity -0 MB in 1 ms | total 2481, -1326 MB, reopened 92 (+278 MB) | ws 5635 MB, private 10775 MB, unity 6393/7698 MB, mono 2015/2327 MB
+2026-12-06 01:27:16 bundle trim: closed 1 + 0 shared, unity -0 MB in 0 ms | total 2482, -1326 MB, reopened 92 (+278 MB) | ws 5637 MB, private 10775 MB, unity 6396/7698 MB, mono 2017/2327 MB
+2026-12-06 01:27:43 bundle trim: closed 8 + 5 shared, unity -4 MB in 1 ms | total 2495, -1330 MB, reopened 98 (+279 MB) | ws 5660 MB, private 10776 MB, unity 6410/7698 MB, mono 2021/2327 MB
+2026-12-06 01:28:10 census in raid: ws 5676 MB, private 10776 MB, unity 6431/7698 MB, mono 2027/2327 MB | system used 5676 MB, total used 8458 MB, gc used 2027 MB, audio used 0 MB, video used 0 MB, profiler used 4585 MB | Texture2D 9469 (191 MB) Cubemap 73 (2 MB) RenderTexture 22 (0 MB) Mesh 33666 (898 MB) AudioClip 17230 (0 MB) TerrainData 0 (0 MB) AnimationClip 9111 (0 MB) | bundles 125
+2026-12-06 01:28:14   objects 4641055: Transform 1377517 (+6693), GameObject 1520432 (+6693), MeshFilter 170230 (+1339), MeshRenderer 105305 (+1321), AnimationEventsStateBehaviour 15972 (+1153), BoxCollider 62416 (+896), LActionState 16345 (+896), PreviewPivot 9594 (+350), ObservedLootItem 8066 (+318), LODGroup 147008 (+315), Mesh 33666 (+275), RainCondensator 3323 (+267), AudioClip 17230 (+264), PlayerStateContainer 1819 (+248), AnimationClip 9111 (+236)
+2026-12-06 01:28:15 in-raid gc: managed 2026 -> 2019 MB in 77 frame(s), 5140 ms, private 10776 MB
+2026-12-06 01:29:16 in-raid gc: managed 2034 -> 2021 MB in 76 frame(s), 1454 ms, private 10799 MB
+2026-12-06 01:30:18 in-raid gc: managed 2028 -> 2022 MB in 70 frame(s), 1345 ms, private 10799 MB
+2026-12-06 01:31:19 in-raid gc: managed 2027 -> 2022 MB in 59 frame(s), 1121 ms, private 10800 MB
+2026-12-06 01:32:14 census in raid: ws 5753 MB, private 10800 MB, unity 6422/7714 MB, mono 2029/2327 MB | system used 5753 MB, total used 8451 MB, gc used 2029 MB, audio used 0 MB, video used 0 MB, profiler used 4567 MB | Texture2D 9469 (191 MB) Cubemap 73 (2 MB) RenderTexture 22 (0 MB) Mesh 33667 (898 MB) AudioClip 17230 (0 MB) TerrainData 0 (0 MB) AnimationClip 9111 (0 MB) | bundles 125
+2026-12-06 01:32:18   objects 4642796: Transform 1378268 (+751), GameObject 1521183 (+751), Rigidbody 3866 (-48), CharacterJoint 227 (-44), MeshFilter 170264 (+34), MeshRenderer 105337 (+32), LActionState 16371 (+26), AnimationEventsStateBehaviour 15995 (+23), BoxCollider 62438 (+22), MetaSpatialAudioSource 553 (+14), MetaXRAudioSourceExperimentalFeatures 553 (+14), MetaXRAudioSource 553 (+14), AudioSource 677 (+14), LODGroup 147022 (+14), ObservedLootItem 8076 (+10)
+2026-12-06 01:32:21 in-raid gc: managed 2274 -> 2024 MB in 88 frame(s), 1657 ms, private 10800 MB
+2026-12-06 01:32:51 bundle trim: closed 6 + 0 shared, unity -3 MB in 1 ms | total 2501, -1334 MB, reopened 98 (+279 MB) | ws 5761 MB, private 10816 MB, unity 6449/7730 MB, mono 2028/2327 MB
+2026-12-06 01:32:54 bundle trim: closed 3 + 0 shared, unity -85 MB in 3 ms | total 2504, -1419 MB, reopened 98 (+279 MB) | ws 5771 MB, private 10828 MB, unity 6464/7742 MB, mono 2029/2327 MB
+2026-12-06 01:33:21 bundle trim: closed 5 + 2 shared, unity -0 MB in 1 ms | total 2511, -1419 MB, reopened 98 (+279 MB) | ws 5775 MB, private 10828 MB, unity 6456/7742 MB, mono 2033/2327 MB
+2026-12-06 01:33:32 in-raid gc: managed 2033 -> 2039 MB in 600 frame(s), 10652 ms, private 10828 MB
+2026-12-06 01:33:51 bundle trim: closed 5 + 0 shared, unity -4 MB in 0 ms | total 2516, -1423 MB, reopened 102 (+288 MB) | ws 6496 MB, private 10836 MB, unity 6468/7750 MB, mono 2048/2327 MB
+2026-12-06 01:33:54 bundle trim: closed 1 + 0 shared, unity -3 MB in 0 ms | total 2517, -1427 MB, reopened 102 (+288 MB) | ws 6505 MB, private 10836 MB, unity 6466/7750 MB, mono 2054/2327 MB
+2026-12-06 01:34:19 pass 1: removed 28 dead handler(s), managed heap 2378 MB, ws 7206 MB, private 10435 MB
+2026-12-06 01:34:19 census after raid pass 1: ws 7206 MB, private 10435 MB, unity 2677/7206 MB, mono 2378/2467 MB | system used 7206 MB, total used 5055 MB, gc used 2378 MB, audio used 0 MB, video used 0 MB, profiler used 1547 MB | Texture2D 6186 (178 MB) Cubemap 50 (2 MB) RenderTexture 7 (0 MB) Mesh 5533 (358 MB) AudioClip 11728 (0 MB) TerrainData 0 (0 MB) AnimationClip 3291 (0 MB) | bundles 95
+2026-12-06 01:34:20   objects 927771: Transform 62793 (-1315475), GameObject 213551 (-1307632), MeshCollider 3572 (-239109), BallisticCollider 107 (-158094), MeshFilter 24167 (-146097), LODGroup 7061 (-139961), MeshRenderer 22880 (-82457), BoxCollider 12364 (-50074), Mesh 5533 (-28134), LimbIK 30 (-17224), LActionState 1002 (-15369), AnimationEventsStateBehaviour 1623 (-14372), Light 186 (-11495), CullingLightObject 12 (-10820), PhysicMaterial 21 (-10692)
+2026-12-06 01:34:25 bundle trim: closed 14 + 0 shared, unity -0 MB in 0 ms | total 2531, -1428 MB, reopened 102 (+288 MB) | ws 8168 MB, private 11264 MB, unity 2895/7206 MB, mono 3262/3270 MB
+2026-12-06 01:34:30 bundle trim: closed 7 + 0 shared, unity -0 MB in 0 ms | total 2538, -1428 MB, reopened 102 (+288 MB) | ws 8624 MB, private 11693 MB, unity 2946/7206 MB, mono 3684/3686 MB
+2026-12-06 01:35:15 bundle trim: 8997 bundles known, 1449 are dependencies
+2026-12-06 01:35:15 bundle trim: closed 2 + 1 shared, unity -0 MB in 1 ms | total 3, -0 MB, reopened 0 (+0 MB) | ws 1348 MB, private 1419 MB, unity 225/432 MB, mono 408/488 MB
+2026-12-06 01:35:34 bundle trim: closed 9 + 0 shared, unity -0 MB in 0 ms | total 12, -0 MB, reopened 1 (+0 MB) | ws 3178 MB, private 3294 MB, unity 745/1014 MB, mono 1618/1714 MB
+2026-12-06 01:35:41 bundle trim: closed 12 + 0 shared, unity -0 MB in 0 ms | total 24, -1 MB, reopened 1 (+0 MB) | ws 3420 MB, private 3548 MB, unity 846/1096 MB, mono 1164/1874 MB
+2026-12-06 01:35:48 bundle trim: closed 8 + 0 shared, unity -1 MB in 0 ms | total 32, -3 MB, reopened 1 (+0 MB) | ws 3502 MB, private 3632 MB, unity 925/1176 MB, mono 1143/1874 MB
+2026-12-06 01:35:52 bundle trim: closed 1 + 0 shared, unity -0 MB in 0 ms | total 33, -3 MB, reopened 1 (+0 MB) | ws 3505 MB, private 3635 MB, unity 930/1176 MB, mono 1154/1874 MB
+2026-12-06 01:35:56 bundle trim: closed 2 + 0 shared, unity -0 MB in 0 ms | total 35, -3 MB, reopened 1 (+0 MB) | ws 3505 MB, private 3635 MB, unity 930/1176 MB, mono 1154/1874 MB
+2026-12-06 01:35:59 bundle trim: closed 1 + 140 shared, unity -5 MB in 236 ms | total 176, -9 MB, reopened 1 (+0 MB) | ws 3523 MB, private 3652 MB, unity 941/1188 MB, mono 1199/1874 MB

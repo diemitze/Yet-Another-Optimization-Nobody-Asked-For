@@ -1,0 +1,6 @@
+RESUME.md
+bin/
+obj/
+*.bak
+bench/boot.config*
+MODPAGE.md

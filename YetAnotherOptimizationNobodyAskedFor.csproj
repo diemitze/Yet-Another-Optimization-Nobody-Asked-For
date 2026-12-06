@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="..\..\ported-4.1\Spt41.Client.props" />
+
+  <PropertyGroup>
+    <AssemblyName>YetAnotherOptimizationNobodyAskedFor</AssemblyName>
+    <RootNamespace>YetAnotherOptimizationNobodyAskedFor</RootNamespace>
+    <Nullable>disable</Nullable>
+    <Version>0.4.0</Version>
+    <OutputPath>bin\$(Configuration)\</OutputPath>
+    <!-- untested, build only -->
+    <Spt41Deploy>false</Spt41Deploy>
+  </PropertyGroup>
+</Project>
