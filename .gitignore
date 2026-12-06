@@ -4,3 +4,5 @@ obj/
 *.bak
 bench/boot.config*
 MODPAGE.md
+release/
+CHANGELOG.md
