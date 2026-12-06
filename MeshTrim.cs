@@ -17,8 +17,6 @@ namespace YetAnotherOptimizationNobodyAskedFor
         private static readonly List<MeshFilter> Rendered = new List<MeshFilter>();
         private static Func<bool> _enabled;
         private static MonoBehaviour _host;
-        private static bool _initSeen;
-        private static int _lateScenes;
 
         // these read their own filter's mesh at runtime
         private static readonly Type[] Keep =
@@ -40,7 +38,6 @@ namespace YetAnotherOptimizationNobodyAskedFor
         private static void OnSceneLoaded(Scene scene, LoadSceneMode mode)
         {
             if (!_enabled()) return;
-            if (_initSeen) _lateScenes++;
             foreach (var root in scene.GetRootGameObjects())
                 foreach (var f in root.GetComponentsInChildren<MeshFilter>(true))
                     if (f.sharedMesh != null && f.GetComponent<Renderer>() != null) Rendered.Add(f);
@@ -48,7 +45,6 @@ namespace YetAnotherOptimizationNobodyAskedFor
 
         private static void InitPrefix()
         {
-            _initSeen = true;
             if (!_enabled()) { Rendered.Clear(); return; }
             try { Trim(); }
             catch (Exception ex) { Plugin.Out("filter trim failed: " + ex); }
@@ -57,7 +53,6 @@ namespace YetAnotherOptimizationNobodyAskedFor
 
         private static void Trim()
         {
-            var before = $"{MemInfo.Process()}, {MemInfo.Unity()}";
             var unity = Profiler.GetTotalAllocatedMemoryLong();
             var watch = System.Diagnostics.Stopwatch.StartNew();
             int cleared = 0, kept = 0;
@@ -71,8 +66,7 @@ namespace YetAnotherOptimizationNobodyAskedFor
                 cleared++;
             }
             var freed = (unity - Profiler.GetTotalAllocatedMemoryLong()) >> 20;
-            Plugin.Out($"filter trim: destroyed {cleared} dead filters, kept {kept}, unity -{freed} MB in {watch.ElapsedMilliseconds} ms | before: {before}");
-            _host.StartCoroutine(After());
+            Plugin.Out($"filter trim: destroyed {cleared} dead filters, kept {kept}, unity -{freed} MB in {watch.ElapsedMilliseconds} ms");
         }
 
         private static bool HasKeep(GameObject go)
@@ -81,17 +75,8 @@ namespace YetAnotherOptimizationNobodyAskedFor
             return false;
         }
 
-        // Init awaits the unload, so a few seconds later its effect shows
-        private static IEnumerator After()
-        {
-            yield return new WaitForSecondsRealtime(15f);
-            Plugin.Out($"filter trim: 15 s later: {MemInfo.Process()}, {MemInfo.Unity()}, late scene loads {_lateScenes}");
-        }
-
         internal static void RaidOver()
         {
-            _initSeen = false;
-            _lateScenes = 0;
             Rendered.Clear();
         }
     }

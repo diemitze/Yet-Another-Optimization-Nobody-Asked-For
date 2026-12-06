@@ -16,7 +16,7 @@ On the client:
 
 - **Event cleanup.** After a raid it removes dead handlers from the `GlobalEventDispatcher` delegates, which otherwise keep the finished raid's world reachable.
 
-There is also a "close shared bundles" option, it's off and you should leave it off (see below), plus a few logging options (census, mesh report, exact heap) that write to `BepInEx/YetAnotherOptimizationNobodyAskedFor.log`.
+There is also a "close shared bundles" option, it's off and you should leave it off (see below). Actions are logged to `BepInEx/YetAnotherOptimizationNobodyAskedFor.log`.
 
 ## Config
 
