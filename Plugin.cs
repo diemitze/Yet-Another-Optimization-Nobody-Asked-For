@@ -18,7 +18,7 @@ namespace YetAnotherOptimizationNobodyAskedFor
     // (ClientGameWorld.RegisterPlayer only ever does +=). The destroyed world keeps its players, bots and
     // loot reachable until the process exits. This removes only handlers whose target is a destroyed Unity object.
     [BepInDependency("com.fika.headless", BepInDependency.DependencyFlags.SoftDependency)]
-    [BepInPlugin("com.20fpsguy.yetanotheroptimizationnobodyaskedfor", "Yet Another Optimization Nobody Asked For", "1.0.0")]
+    [BepInPlugin("com.20fpsguy.yetanotheroptimizationnobodyaskedfor", "Yet Another Optimization Nobody Asked For", "1.0.1")]
     public class Plugin : BaseUnityPlugin
     {
         private const BindingFlags Inst = BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic;
@@ -27,12 +27,7 @@ namespace YetAnotherOptimizationNobodyAskedFor
         private static ManualLogSource _log;
         private ConfigEntry<bool> _enabled, _pace, _meshTrim, _bundleTrim, _depTrim;
         private ConfigEntry<int> _paceSeconds;
-        // own append-only file: the headless restarts after each raid and BepInEx overwrites LogOutput.log
-        internal static void Out(string m)
-        {
-            _log.LogInfo(m);
-            try { System.IO.File.AppendAllText(System.IO.Path.Combine(BepInEx.Paths.BepInExRootPath, "YetAnotherOptimizationNobodyAskedFor.log"), DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss ") + m + Environment.NewLine); } catch { }
-        }
+        internal static void Out(string m) => _log.LogDebug(m);
 
         private void Awake()
         {
@@ -52,7 +47,7 @@ namespace YetAnotherOptimizationNobodyAskedFor
             }
             StartCoroutine(Run());
             StartCoroutine(Pace());
-            _log.LogInfo("Yet Another Optimization Nobody Asked For 1.0.0 loaded");
+            _log.LogInfo("Yet Another Optimization Nobody Asked For 1.0.1 loaded");
         }
 
         // The headless runs with the GC off, so a long raid piles up garbage (10+ GB seen). One full collection
